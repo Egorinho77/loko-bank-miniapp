@@ -52,7 +52,9 @@ export default function CurrencyPage() {
       setRates(actualRates);
       setDate(data.Date);
     } catch {
+      console.error('Ошибка загрузки курсов валют:', err),
       setError('Не удалось загрузить курсы. Проверьте подключение к интернету.');
+      
     } finally {
       setLoading(false);
     }
