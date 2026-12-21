@@ -1,0 +1,13 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+
+# Telegram Bot
+aiogram>=3.0,<4.0
+
+# Парсинг данных
+beautifulsoup4
+requests
