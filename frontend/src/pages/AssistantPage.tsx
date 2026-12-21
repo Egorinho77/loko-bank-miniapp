@@ -10,7 +10,7 @@ interface Message {
   content: string;
 }
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://joke-license-ace-neon.trycloudflare.com';
 
 function getConversationId() {
   let id = localStorage.getItem('loko_chat_id');
