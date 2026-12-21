@@ -1,0 +1,250 @@
+
+.currency-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.currency-heading h1 {
+  margin: 8px 0;
+  color: #172b4d;
+  font-size: 26px;
+}
+
+.currency-heading p {
+  margin: 0;
+  color: #7b8495;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.currency-eyebrow {
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.currency-rates-card,
+.currency-converter,
+.currency-bank-note {
+  background: #ffffff;
+  border: 1px solid #e9ebf0;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(20, 35, 65, 0.04);
+}
+
+.currency-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.currency-card-heading h2,
+.converter-heading h2 {
+  margin: 0 0 5px;
+  color: #172b4d;
+  font-size: 18px;
+}
+
+.currency-card-heading p,
+.converter-heading p {
+  margin: 0;
+  color: #8a93a3;
+  font-size: 12px;
+}
+
+.currency-refresh {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 12px;
+  background: #eff4ff;
+  color: #2563eb;
+}
+
+.currency-refresh:disabled {
+  opacity: 0.6;
+}
+
+.refresh-spinning {
+  animation: currency-spin 1s linear infinite;
+}
+
+@keyframes currency-spin {
+  to { transform: rotate(360deg); }
+}
+
+.currency-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.currency-row:last-child {
+  border-bottom: 0;
+}
+
+.currency-name,
+.currency-value {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.currency-name strong {
+  color: #172b4d;
+  font-size: 16px;
+}
+
+.currency-name span,
+.currency-value span {
+  color: #8a93a3;
+  font-size: 12px;
+}
+
+.currency-value {
+  text-align: right;
+}
+
+.currency-value strong {
+  color: #172b4d;
+  font-size: 16px;
+}
+
+.currency-updated {
+  margin-top: 8px;
+  color: #8a93a3;
+  font-size: 11px;
+}
+
+.currency-status {
+  padding: 28px 0;
+  color: #7b8495;
+  text-align: center;
+  font-size: 14px;
+}
+
+.currency-error {
+  padding: 18px 0;
+  color: #b42318;
+  font-size: 13px;
+}
+
+.currency-error button {
+  margin-top: 8px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #eff4ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.converter-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.converter-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #eff4ff;
+  color: #2563eb;
+}
+
+.currency-converter label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #596579;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.currency-converter input,
+.currency-converter select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 13px;
+  border: 1px solid #e1e7f0;
+  border-radius: 11px;
+  outline: none;
+  background: #ffffff;
+  color: #172b4d;
+  font-size: 15px;
+}
+
+.currency-converter input:focus,
+.currency-converter select:focus {
+  border-color: #2563eb;
+}
+
+.converter-result {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 17px;
+  border-radius: 13px;
+  background: #eff4ff;
+}
+
+.converter-result span {
+  color: #65738b;
+  font-size: 12px;
+}
+
+.converter-result strong {
+  color: #172b4d;
+  font-size: 24px;
+}
+
+.converter-result small {
+  color: #7b8495;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.currency-bank-note h3 {
+  margin: 0 0 9px;
+  color: #172b4d;
+  font-size: 16px;
+}
+
+.currency-bank-note p {
+  margin: 0 0 15px;
+  color: #7b8495;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.currency-bank-note a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.currency-disclaimer {
+  margin: 0 2px 15px;
+  color: #929aaa;
+  font-size: 11px;
+  line-height: 1.5;
+}
