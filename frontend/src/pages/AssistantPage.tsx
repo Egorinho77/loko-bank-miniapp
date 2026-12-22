@@ -10,7 +10,7 @@ interface Message {
   content: string;
 }
 
-const API_URL = 'https://joke-license-ace-neon.trycloudflare.com';
+const API_URL = 'https://novel-universe-spelling-dishes.trycloudflare.com';
 
 function getConversationId() {
   let id = localStorage.getItem('loko_chat_id');
